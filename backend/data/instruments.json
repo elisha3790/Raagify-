@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Sitar",
+    "category": "String (Plucked)",
+    "description": "The Sitar is a plucked stringed instrument, famous globally. It has sympathetic strings that provide a rich, resonant sound and movable frets.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1595064085577-7c2ef98ec311?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "sitar"
+  },
+  {
+    "name": "Tabla",
+    "category": "Percussion",
+    "description": "The Tabla is a pair of hand drums (bayan and dayan) and is the principal percussion instrument in Hindustani classical music.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "tabla"
+  },
+  {
+    "name": "Bansuri",
+    "category": "Wind",
+    "description": "The Bansuri is a side-blown bamboo flute. It is known for its incredibly expressive, vocal-like, and meditative tone.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1510914902120-cf45b08c6a0b?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "bansuri"
+  },
+  {
+    "name": "Sarod",
+    "category": "String (Plucked)",
+    "description": "The Sarod is a fretless plucked string instrument with a metal fingerboard, known for its deep, weighty, and introspective sound.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1541484793-cc4cde6ebcd2?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "sarod"
+  },
+  {
+    "name": "Santoor",
+    "category": "String (Struck)",
+    "description": "The Santoor is a hammered dulcimer with origins in Kashmir. It is played with delicate wooden mallets, producing a shimmering cascade of notes.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1549423984-2a13809cb9f3?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "santoor"
+  },
+  {
+    "name": "Harmonium",
+    "category": "Wind (Keyboard)",
+    "description": "A small, hand-pumped reed organ. While of European origin, it has been deeply integrated into Indian music for vocal accompaniment.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "harmonium"
+  },
+  {
+    "name": "Pakhawaj",
+    "category": "Percussion",
+    "description": "A barrel-shaped, two-headed drum. It is the traditional accompaniment for the ancient Dhrupad vocal style.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "pakhawaj"
+  },
+  {
+    "name": "Sarangi",
+    "category": "String (Bowed)",
+    "description": "A fretless bowed string instrument carved from a single block of wood. It is said to most closely resemble the human voice.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1541484793-cc4cde6ebcd2?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "sarangi"
+  },
+  {
+    "name": "Shehnai",
+    "category": "Wind",
+    "description": "A double-reed instrument similar to the oboe, traditionally played at weddings and temples for its auspicious sound.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1510914902120-cf45b08c6a0b?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "shehnai"
+  },
+  {
+    "name": "Tanpura",
+    "category": "String (Plucked)",
+    "description": "The Tanpura is a long-necked plucked lute that provides the continuous harmonic drone (Sa-Pa) essential for Indian classical music.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1595064085577-7c2ef98ec311?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "tanpura"
+  },
+  {
+    "name": "Rudra Veena",
+    "category": "String (Plucked)",
+    "description": "An ancient, large plucked string instrument used in Dhrupad music, consisting of a bamboo tube and two large gourd resonators.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1541484793-cc4cde6ebcd2?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "rudra-veena"
+  },
+  {
+    "name": "Surbahar",
+    "category": "String (Plucked)",
+    "description": "Also known as the bass sitar. It is larger, with thicker strings, designed to play deep, slow alap portions.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1595064085577-7c2ef98ec311?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "surbahar"
+  },
+  {
+    "name": "Esraj",
+    "category": "String (Bowed)",
+    "description": "A bowed string instrument with frets, combining elements of the Sitar and Sarangi.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1541484793-cc4cde6ebcd2?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "esraj"
+  },
+  {
+    "name": "Dilruba",
+    "category": "String (Bowed)",
+    "description": "Similar to the Esraj, heavily used in Sikh devotional music (Gurbani Kirtan).",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1541484793-cc4cde6ebcd2?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "dilruba"
+  },
+  {
+    "name": "Saraswati Veena",
+    "category": "String (Plucked)",
+    "description": "The primary plucked string instrument of Carnatic (South Indian) classical music.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1595064085577-7c2ef98ec311?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "saraswati-veena"
+  },
+  {
+    "name": "Mridangam",
+    "category": "Percussion",
+    "description": "The primary percussion instrument in Carnatic music. A double-sided drum providing complex rhythmic accompaniment.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "mridangam"
+  },
+  {
+    "name": "Ghatam",
+    "category": "Percussion",
+    "description": "A clay pot used as a percussion instrument in Carnatic music, played with the fingers, thumbs, and palms.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "ghatam"
+  },
+  {
+    "name": "Kanjira",
+    "category": "Percussion",
+    "description": "A South Indian frame drum, similar to a tambourine but capable of deep bass tones through skin bending.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "kanjira"
+  },
+  {
+    "name": "Violin (Indian)",
+    "category": "String (Bowed)",
+    "description": "The standard Western violin, played sitting cross-legged. It is a staple in Carnatic music and increasingly common in Hindustani.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1541484793-cc4cde6ebcd2?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "violin-(indian)"
+  },
+  {
+    "name": "Jal Tarang",
+    "category": "Percussion (Melodic)",
+    "description": "A rare instrument consisting of ceramic bowls filled with varying levels of water to tune them, struck with wooden sticks.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "jal-tarang"
+  },
+  {
+    "name": "Swarmandal",
+    "category": "String (Plucked)",
+    "description": "A small harp or zither used by vocalists to provide an arpeggiated melodic accompaniment.",
+    "metadata_json": {
+      "image": "https://images.unsplash.com/photo-1549423984-2a13809cb9f3?auto=format&fit=crop&q=80&w=800"
+    },
+    "image_url": "swarmandal"
+  }
+]

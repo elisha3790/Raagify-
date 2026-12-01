@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Teentaal",
+    "beat_count": 16,
+    "description": "Teentaal is the most common and symmetrical rhythmic cycle in Hindustani classical music. It has 16 beats divided into 4 equal divisions of 4 beats each (4-4-4-4).",
+    "metadata_json": {},
+    "bols": "Dha Dhin Dhin Dha | Dha Dhin Dhin Dha | Dha Tin Tin Ta | Ta Dhin Dhin Dha"
+  },
+  {
+    "name": "Ektaal",
+    "beat_count": 12,
+    "description": "Ektaal is widely used in both Vilambit (slow) and Drut (fast) Khayal singing. It consists of 12 beats divided into 6 divisions of 2 beats each (2-2-2-2-2-2).",
+    "metadata_json": {},
+    "bols": "Dhin Dhin | DhaGe TiRikiTa | Tu Na | Kat Ta | DhaGe TiRikiTa | Dhi Na"
+  },
+  {
+    "name": "Jhaptal",
+    "beat_count": 10,
+    "description": "Jhaptal is an asymmetric cycle of 10 beats, favored for medium tempo (Madhya Laya) compositions. It is divided as 2-3-2-3.",
+    "metadata_json": {},
+    "bols": "Dhi Na | Dhi Dhi Na | Ti Na | Dhi Dhi Na"
+  },
+  {
+    "name": "Rupak",
+    "beat_count": 7,
+    "description": "Rupak is unique because its first beat (Sam) is also its Khali (empty/unaccented beat). It has 7 beats divided as 3-2-2.",
+    "metadata_json": {},
+    "bols": "Tin Tin Na | Dhin Na | Dhin Na"
+  },
+  {
+    "name": "Dadra",
+    "beat_count": 6,
+    "description": "Dadra is a popular 6-beat cycle used in light classical music, thumri, and folk songs. It is divided into 2 equal halves of 3 beats (3-3).",
+    "metadata_json": {},
+    "bols": "Dha Dhi Na | Dha Tu Na"
+  },
+  {
+    "name": "Keharwa",
+    "beat_count": 8,
+    "description": "Keharwa is a highly versatile 8-beat cycle used in bhajans, ghazals, and folk music. It is divided into 2 halves of 4 beats (4-4).",
+    "metadata_json": {},
+    "bols": "Dha Ge Na Ti | Na Ka Dhi Na"
+  },
+  {
+    "name": "Deepchandi",
+    "beat_count": 14,
+    "description": "Deepchandi has 14 beats and a lilting rhythm. It is prominently used in Thumri and Hori compositions. Divided as 3-4-3-4.",
+    "metadata_json": {},
+    "bols": "Dha Dhin (S) | Dha Dha Tin (S) | Ta Tin (S) | Dha Dha Dhin (S)"
+  },
+  {
+    "name": "Dhamar",
+    "beat_count": 14,
+    "description": "Dhamar has 14 beats but an uneven, robust structure (5-2-3-4). It is associated with the ancient Dhrupad style and Holi songs.",
+    "metadata_json": {},
+    "bols": "Ka Dhi Ta Dhi Ta | Dha (S) | Ga Ti Ta | Ti Ta Ta (S)"
+  },
+  {
+    "name": "Ada Chautal",
+    "beat_count": 14,
+    "description": "Ada Chautal is a 14-beat cycle used in Khayal singing. It is divided into 7 equal sections of 2 beats each (2-2-2-2-2-2-2).",
+    "metadata_json": {},
+    "bols": "Dhin TiRikiTa | Dhin Na | Tu Na | Kat Ta | TiRikiTa Dhin | Na Dhi | Dhi Na"
+  },
+  {
+    "name": "Tilwada",
+    "beat_count": 16,
+    "description": "Tilwada shares the 16-beat structure (4-4-4-4) with Teentaal but is played exclusively in very slow (Vilambit) tempo.",
+    "metadata_json": {},
+    "bols": "Dha TiRikiTa Dhin Dhin | Dha Dha Tin Tin | Ta TiRikiTa Dhin Dhin | Dha Dha Dhin Dhin"
+  },
+  {
+    "name": "Jhoomra",
+    "beat_count": 14,
+    "description": "Jhoomra is a slow 14-beat cycle used for profound Vilambit Khayal compositions. Divided as 3-4-3-4.",
+    "metadata_json": {},
+    "bols": "Dhin (S) Dha TiRikiTa | Dhin Dhin Dhage TiRikiTa | Tin (S) Ta TiRikiTa | Dhin Dhin Dhage TiRikiTa"
+  },
+  {
+    "name": "Chautal",
+    "beat_count": 12,
+    "description": "Chautal is a vigorous 12-beat cycle associated primarily with the ancient Dhrupad style of singing.",
+    "metadata_json": {},
+    "bols": "Dha Dha | Din Ta | KiTa Dha | Din Ta | TiTa KaTa | GaDi GeNa"
+  },
+  {
+    "name": "Sooltal",
+    "beat_count": 10,
+    "description": "Sooltal is a fast-paced 10-beat cycle used in Dhrupad. It is divided as 2-2-2-2-2.",
+    "metadata_json": {},
+    "bols": "Dha Dha | Din Ta | KiTa Dha | TiTa KaTa | GaDi GeNa"
+  },
+  {
+    "name": "Teevra",
+    "beat_count": 7,
+    "description": "Teevra is a 7-beat cycle used in Dhrupad, played mainly on the Pakhawaj. Divided as 3-2-2.",
+    "metadata_json": {},
+    "bols": "Dha Din Ta | TiTa KaTa | GaDi GeNa"
+  },
+  {
+    "name": "Roopak",
+    "beat_count": 7,
+    "description": "Another spelling for Rupak. A famous 7-beat rhythm (3-2-2).",
+    "metadata_json": {},
+    "bols": "Tin Tin Na | Dhin Na | Dhin Na"
+  },
+  {
+    "name": "Addha Taal",
+    "beat_count": 16,
+    "description": "Addha is a syncopated 16-beat cycle similar to Teentaal, often used in Thumri and light classical forms.",
+    "metadata_json": {},
+    "bols": "Dha Dhin (S) Dha | Dha Dhin (S) Dha | Dha Tin (S) Ta | Ta Dhin (S) Dha"
+  },
+  {
+    "name": "Pashto",
+    "beat_count": 7,
+    "description": "Pashto is a 7-beat folk rhythm popular in the mountains and used in light classical Ghazals.",
+    "metadata_json": {},
+    "bols": "Tin (S) Ta | Dhin (S) | Dha Ge"
+  },
+  {
+    "name": "Khemta",
+    "beat_count": 6,
+    "description": "Khemta is a variant of Dadra (6 beats), played with a distinct folk-style swing.",
+    "metadata_json": {},
+    "bols": "Dha Ge Na | Ti Na Ka"
+  }
+]

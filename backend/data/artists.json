@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Pandit Ravi Shankar",
+    "instrument_id": null,
+    "bio": "Pandit Ravi Shankar was a world-renowned Sitar maestro who played a crucial role in introducing Indian classical music to the West. He collaborated extensively with international musicians like George Harrison and Yehudi Menuhin.",
+    "metadata_json": {
+      "instrument_name": "Sitar"
+    },
+    "image_url": "pandit-ravi-shankar"
+  },
+  {
+    "name": "Ustad Zakir Hussain",
+    "instrument_id": null,
+    "bio": "Ustad Zakir Hussain is a legendary Tabla virtuoso recognized globally for his brilliant performances and cross-cultural collaborations, including the group Shakti.",
+    "metadata_json": {
+      "instrument_name": "Tabla"
+    },
+    "image_url": "ustad-zakir-hussain"
+  },
+  {
+    "name": "Pandit Hariprasad Chaurasia",
+    "instrument_id": null,
+    "bio": "Pandit Hariprasad Chaurasia is India's most celebrated Bansuri (flute) maestro. He is known for expanding the flute's repertoire in classical music and his innovative blowing techniques.",
+    "metadata_json": {
+      "instrument_name": "Bansuri"
+    },
+    "image_url": "pandit-hariprasad-chaurasia"
+  },
+  {
+    "name": "Ustad Bismillah Khan",
+    "instrument_id": null,
+    "bio": "Ustad Bismillah Khan elevated the Shehnai from a folk and ceremonial instrument to the concert stage. He is one of the few musicians awarded the Bharat Ratna, India's highest civilian honor.",
+    "metadata_json": {
+      "instrument_name": "Shehnai"
+    },
+    "image_url": "ustad-bismillah-khan"
+  },
+  {
+    "name": "Pandit Bhimsen Joshi",
+    "instrument_id": null,
+    "bio": "A titan of Hindustani vocal music belonging to the Kirana gharana. Pandit Bhimsen Joshi was famous for his powerful voice, breathtaking taans, and soulful renditions of abhangs.",
+    "metadata_json": {
+      "instrument_name": "Vocal"
+    },
+    "image_url": "pandit-bhimsen-joshi"
+  },
+  {
+    "name": "Kishori Amonkar",
+    "instrument_id": null,
+    "bio": "Gaanasaraswati Kishori Amonkar was a leading vocalist of the Jaipur-Atrauli gharana. She was known for her deeply emotional singing and avant-garde approach to classical music.",
+    "metadata_json": {
+      "instrument_name": "Vocal"
+    },
+    "image_url": "kishori-amonkar"
+  },
+  {
+    "name": "Ustad Amjad Ali Khan",
+    "instrument_id": null,
+    "bio": "A distinguished Sarod maestro belonging to the Senia Bangash lineage. He is known for his fast, clear phrasing (ekhara taans) and deep emotional resonance.",
+    "metadata_json": {
+      "instrument_name": "Sarod"
+    },
+    "image_url": "ustad-amjad-ali-khan"
+  },
+  {
+    "name": "Ustad Ali Akbar Khan",
+    "instrument_id": null,
+    "bio": "One of the greatest Sarod players of the 20th century. Son of the legendary Allauddin Khan, he established the Ali Akbar College of Music to propagate Indian classical music worldwide.",
+    "metadata_json": {
+      "instrument_name": "Sarod"
+    },
+    "image_url": "ustad-ali-akbar-khan"
+  },
+  {
+    "name": "Pandit Shivkumar Sharma",
+    "instrument_id": null,
+    "bio": "Pandit Shivkumar Sharma is credited with single-handedly bringing the Kashmiri folk instrument, the Santoor, to the Hindustani classical concert stage.",
+    "metadata_json": {
+      "instrument_name": "Santoor"
+    },
+    "image_url": "pandit-shivkumar-sharma"
+  },
+  {
+    "name": "Ustad Amir Khan",
+    "instrument_id": null,
+    "bio": "Founder of the Indore gharana, Ustad Amir Khan was known for his deeply meditative, slow-paced (ati-vilambit) khayal renditions and his intellectual approach to music.",
+    "metadata_json": {
+      "instrument_name": "Vocal"
+    },
+    "image_url": "ustad-amir-khan"
+  },
+  {
+    "name": "Pandit Kumar Gandharva",
+    "instrument_id": null,
+    "bio": "A highly original and rebellious vocalist who broke away from strict gharana traditions. He is famous for his innovative raag creations and Nirguni bhajans.",
+    "metadata_json": {
+      "instrument_name": "Vocal"
+    },
+    "image_url": "pandit-kumar-gandharva"
+  },
+  {
+    "name": "Begum Akhtar",
+    "instrument_id": null,
+    "bio": "Known as 'Mallika-e-Ghazal' (Queen of Ghazals), Begum Akhtar was the foremost exponent of Thumri, Dadra, and Ghazal in the 20th century.",
+    "metadata_json": {
+      "instrument_name": "Vocal"
+    },
+    "image_url": "begum-akhtar"
+  },
+  {
+    "name": "Ustad Bade Ghulam Ali Khan",
+    "instrument_id": null,
+    "bio": "A legendary vocalist of the Patiala gharana. He possessed a voice of extraordinary range and flexibility, equally adept at majestic Khayals and romantic Thumris.",
+    "metadata_json": {
+      "instrument_name": "Vocal"
+    },
+    "image_url": "ustad-bade-ghulam-ali-khan"
+  },
+  {
+    "name": "Pandit Jasraj",
+    "instrument_id": null,
+    "bio": "The doyen of the Mewati gharana, Pandit Jasraj was celebrated for his rich, sonorous voice, spiritual depth, and his unique jugalbandi concept called 'Jasrangi'.",
+    "metadata_json": {
+      "instrument_name": "Vocal"
+    },
+    "image_url": "pandit-jasraj"
+  },
+  {
+    "name": "Ustad Vilayat Khan",
+    "instrument_id": null,
+    "bio": "A revolutionary Sitar maestro who introduced the 'Gayaki Ang' (vocal style) to the sitar, making the instrument closely mimic the nuances of the human voice.",
+    "metadata_json": {
+      "instrument_name": "Sitar"
+    },
+    "image_url": "ustad-vilayat-khan"
+  },
+  {
+    "name": "Ustad Alla Rakha",
+    "instrument_id": null,
+    "bio": "A legendary Tabla maestro of the Punjab gharana. He frequently accompanied Ravi Shankar and played a pivotal role in popularizing the tabla globally.",
+    "metadata_json": {
+      "instrument_name": "Tabla"
+    },
+    "image_url": "ustad-alla-rakha"
+  },
+  {
+    "name": "Pandit Ram Narayan",
+    "instrument_id": null,
+    "bio": "Pandit Ram Narayan is credited with elevating the Sarangi from a mere accompanying instrument to a respected solo concert instrument.",
+    "metadata_json": {
+      "instrument_name": "Sarangi"
+    },
+    "image_url": "pandit-ram-narayan"
+  },
+  {
+    "name": "M.S. Subbulakshmi",
+    "instrument_id": null,
+    "bio": "A legendary Carnatic vocalist and the first musician to be awarded the Bharat Ratna. Her renditions of devotionals like the Venkateshwara Suprabhatam are iconic.",
+    "metadata_json": {
+      "instrument_name": "Vocal (Carnatic)"
+    },
+    "image_url": "m.s.-subbulakshmi"
+  },
+  {
+    "name": "U. Srinivas",
+    "instrument_id": null,
+    "bio": "A child prodigy who adapted the Western mandolin for Carnatic classical music. 'Mandolin' Srinivas achieved global acclaim before his tragic early passing.",
+    "metadata_json": {
+      "instrument_name": "Mandolin"
+    },
+    "image_url": "u.-srinivas"
+  },
+  {
+    "name": "L. Subramaniam",
+    "instrument_id": null,
+    "bio": "A highly acclaimed violinist, composer, and conductor trained in both Carnatic and Western classical music, known for his global fusion projects.",
+    "metadata_json": {
+      "instrument_name": "Violin"
+    },
+    "image_url": "l.-subramaniam"
+  },
+  {
+    "name": "Girija Devi",
+    "instrument_id": null,
+    "bio": "Known as the 'Queen of Thumri', Girija Devi was a stalwart of the Benaras gharana, celebrated for her mastery over semi-classical forms.",
+    "metadata_json": {
+      "instrument_name": "Vocal"
+    },
+    "image_url": "girija-devi"
+  },
+  {
+    "name": "Pandit Nikhil Banerjee",
+    "instrument_id": null,
+    "bio": "A profoundly brilliant Sitar maestro of the Maihar gharana, known for his introspective, deeply spiritual, and technically flawless playing.",
+    "metadata_json": {
+      "instrument_name": "Sitar"
+    },
+    "image_url": "pandit-nikhil-banerjee"
+  },
+  {
+    "name": "Prabha Atre",
+    "instrument_id": null,
+    "bio": "A senior vocalist of the Kirana gharana, known for her aesthetic perfection, compositions (bandishes), and academic contributions to music.",
+    "metadata_json": {
+      "instrument_name": "Vocal"
+    },
+    "image_url": "prabha-atre"
+  },
+  {
+    "name": "Annapurna Devi",
+    "instrument_id": null,
+    "bio": "A reclusive genius of the Surbahar, daughter of Allauddin Khan, and teacher to giants like Hariprasad Chaurasia and Nikhil Banerjee.",
+    "metadata_json": {
+      "instrument_name": "Surbahar"
+    },
+    "image_url": "annapurna-devi"
+  },
+  {
+    "name": "Zia Mohiuddin Dagar",
+    "instrument_id": null,
+    "bio": "A master of the Rudra Veena who revitalized the instrument by redesigning it to play slower, deeper notes for Dhrupad music.",
+    "metadata_json": {
+      "instrument_name": "Rudra Veena"
+    },
+    "image_url": "zia-mohiuddin-dagar"
+  },
+  {
+    "name": "Pandit Anindo Chatterjee",
+    "instrument_id": null,
+    "bio": "One of India's most accomplished Tabla players, representing the Farrukhabad gharana. Known for his crisp clarity and immense repertoire.",
+    "metadata_json": {
+      "instrument_name": "Tabla"
+    },
+    "image_url": "pandit-anindo-chatterjee"
+  }
+]
